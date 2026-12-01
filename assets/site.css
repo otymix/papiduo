@@ -89,7 +89,7 @@ footer a{font-weight:700;text-decoration:none}footer p{flex-basis:100%;margin:6p
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 
 /* fiches à imprimer */
-.pr{padding:30px 34px 34px 58px}.pr h1{font-family:var(--title);margin:0 0 8px;font-size:clamp(28px,4vw,40px);line-height:1.1}.pr h2{font-family:var(--title);margin:26px 0 8px;font-size:24px}
+.pr{padding:30px 34px 34px 58px;margin-top:26px}.pr h1{font-family:var(--title);margin:0 0 8px;font-size:clamp(28px,4vw,40px);line-height:1.1}.pr h2{font-family:var(--title);margin:26px 0 8px;font-size:24px}
 .pr .lead{font-size:19px;font-weight:600;margin:0 0 14px}.pr ol{padding-left:22px}.pr li{margin:0 0 8px}
 .prtop{display:grid;grid-template-columns:1.15fr 1fr;gap:28px;align-items:start}.prtop>*{min-width:0}.pr h1{overflow-wrap:break-word}
 .prev{display:flex;gap:14px}.prev a{flex:1}.prev img{display:block;width:100%;height:auto;border-radius:6px;background:#fff;box-shadow:0 8px 22px rgba(40,20,5,.3)}.prev a:nth-child(1) img{transform:rotate(-1.5deg)}.prev a:nth-child(2) img{transform:rotate(1.5deg)}
