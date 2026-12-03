@@ -9,7 +9,7 @@ Key facts:
 - How it works: the phone or tablet lies flat between two players; the top half of the screen is turned 180° for the player opposite. Games last about 5 minutes.
 - Skills: reading (syllables, phonics), math (addition, times tables, money, telling the time), logic and memory, languages (English/Spanish/French words), coding and understanding AI, drawing, shapes and space, active games.
 - Evening Tournament: one game a night for 7, 15 or 21 evenings, 2 to 4 players, with a podium and medals for everyone.
-- Privacy: no data leaves the device. The microphone is only used in "The Sound Factory" (speech practice), if a parent enables it, and is analysed on the device.
+- Privacy: no data leaves the device. PapiDuo has no server and the app never connects to the internet (no account, no ads, no trackers, no analytics); names, scores and settings stay on the device. The microphone is only used in "The Sound Factory" (speech practice), if a parent enables it, and is analysed on the device.
 
 ## Download
 - [App Store (iPhone, iPad)](https://apps.apple.com/app/id6832245358)
