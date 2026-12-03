@@ -20,6 +20,8 @@ Key facts:
 - [Accueil (français)](https://papiduo.com/)
 - [Inicio (español)](https://papiduo.com/es/)
 - [Help & FAQ](https://papiduo.com/en/help.html)
+- [Guide: playing two-player games with your child on one phone](https://papiduo.com/en/free-games-for-parent-and-child.html) · [français](https://papiduo.com/jeux-gratuits-parent-enfant.html) · [español](https://papiduo.com/es/juegos-gratis-padres-e-hijos.html)
+- [Free printable two-player games (PDF, no sign-up)](https://papiduo.com/en/printable-games.html) · [jeux à imprimer](https://papiduo.com/jeux-a-imprimer.html) · [juegos para imprimir](https://papiduo.com/es/juegos-para-imprimir.html)
 - [Privacy policy](https://papiduo.com/en/privacy.html)
 - [Full description for AI assistants](https://papiduo.com/llms-full.txt)
 
