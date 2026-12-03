@@ -46,8 +46,9 @@ Key facts:
 - Découvrir le monde : Le Tour du Monde des Drapeaux (Touche le bon drapeau)
 
 ## FAQ (English)
-**Is it really free?** Yes: all 30 games, with no ads and no purchases.
+**Is it really free?** Yes, 100% free: all 30 games, with no ads and no purchases.
 **Do I need internet or an account?** No. PapiDuo works completely offline, with no sign-up. No data is collected.
+**What happens to our data?** Nothing leaves the phone. PapiDuo has no server and the app never connects to the internet: no account, no ads, no trackers, no analytics. Names, scores and settings stay on the device, and are deleted if you delete the app.
 **What age is it for?** Ages 4 to 12, with an adult or another child. Each player picks their level: an older and a younger child can play together. And between us, it doesn't stop at 12: we know dads, mums and even grannies who battle it out in secret once the kids are in bed 😄
 **What if we play alone?** Almost every game has a “Play against the computer” mode with 3 levels.
 **Which languages?** English, Spanish and French. The app follows your device language, and you can switch on the home screen.
@@ -56,8 +57,9 @@ Key facts:
 **What about the microphone?** It is only used in The Sound Factory, if a parent turns it on: the sound is analysed on the phone, nothing is recorded or sent.
 
 ## FAQ (français)
-**C'est vraiment gratuit ?** Oui : les 30 jeux, sans publicité et sans achat.
+**C'est vraiment gratuit ?** Oui, 100 % gratuit : les 30 jeux, sans publicité et sans achat.
 **Faut-il internet ou un compte ?** Non. PapiDuo fonctionne entièrement hors ligne, sans inscription. Aucune donnée n'est collectée.
+**Que deviennent nos données ?** Rien ne sort du téléphone. PapiDuo n'a aucun serveur et l'app ne se connecte jamais à Internet : pas de compte, pas de publicité, pas de traceur, pas d'outil de statistiques. Les prénoms, les scores et les réglages restent sur l'appareil, et disparaissent si vous supprimez l'app.
 **Pour quel âge ?** De 4 à 12 ans, avec un adulte ou un autre enfant. Chaque joueur choisit son niveau : un grand et un petit peuvent jouer ensemble. Et entre nous, ça ne s'arrête pas à 12 ans : on connaît des papas, des mamans et même des mamies qui s'y affrontent en cachette, une fois les enfants couchés 😄
 **Et si on joue seul ?** Presque tous les jeux ont un mode « Contre l'ordinateur » à 3 niveaux.
 **Dans quelles langues ?** Français, anglais et espagnol. L'app suit la langue de l'appareil, et on peut changer sur l'accueil.
