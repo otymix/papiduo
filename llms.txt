@@ -1,6 +1,6 @@
 # PapiDuo
 
-> PapiDuo is a free mobile app (iPhone, iPad, Android) with 30 educational games for two players on the same screen, face to face, designed for a parent and a child aged 4 to 12. No ads, no in-app purchases, works offline, no account, no data collected. Available in French, English and Spanish. Tagline: "The screen that brings you closer" (French: « L'écran qui rapproche »).
+> PapiDuo is a free mobile app (iPhone, iPad, Android) with 31 educational games for two players on the same screen, face to face, designed for a parent and a child aged 4 to 12. No ads, no in-app purchases, works offline, no account, no data collected. Available in French, English and Spanish. Tagline: "The screen that brings you closer" (French: « L'écran qui rapproche »).
 
 Key facts:
 - Developer: Othman Lahoui (independent, France). Contact: otymix@hotmail.com
@@ -25,8 +25,8 @@ Key facts:
 - [Privacy policy](https://papiduo.com/en/privacy.html)
 - [Full description for AI assistants](https://papiduo.com/llms-full.txt)
 
-## The 30 games (by skill)
-- Math and numbers: The Little Shopkeeper (Pay and give change), Tick-Tock Duel (Read the clock, fast!), All Aboard! (Fill your trains), Move Over! (Dice and cards 1 to 6), Quick Pairs! (Numbers and dots, fast!), Multi-Dice (Calculate and line up 4), Shut the Box (Add up the dice), Race Home (Go round, bring them home)
+## The 31 games (by skill)
+- Math and numbers: Tug of War! (Think fast, pull hard!), The Little Shopkeeper (Pay and give change), Tick-Tock Duel (Read the clock, fast!), All Aboard! (Fill your trains), Move Over! (Dice and cards 1 to 6), Quick Pairs! (Numbers and dots, fast!), Multi-Dice (Calculate and line up 4), Shut the Box (Add up the dice), Race Home (Go round, bring them home)
 - Logic and memory: The Fireflies (Follow them with your eyes!), The Conductor (Conductor says… or not?), The Secret Code (Find the hidden code), Line Them Up! (Tic-tac-toe & Drop Four), Dots and Boxes (Close the boxes), Number Hide & Seek (Remember where they are)
 - Words, sounds and languages: The Syllable Rocket (I'm learning to read!), The Sound Factory (Say sounds well, together), The Travelling Parrot (Learn words from far away), Treasure Grid (Crosswords for two), Sound Hunt (Listen and buzz!)
 - Create and draw: Guess My Drawing (Draw, guess, together), Dice Monsters (Build your monster)
