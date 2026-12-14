@@ -1,0 +1,27 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>PapiDuo · Défi</title><link rel="icon" href="/assets/logo.svg">
+<style>:root{--ink:#1d2533}*{box-sizing:border-box}body{margin:0;min-height:100vh;font-family:Fredoka,ui-rounded,system-ui,sans-serif;color:var(--ink);
+background:#c99a68 linear-gradient(#d8b083,#c08d5a);display:flex;align-items:center;justify-content:center;padding:16px}
+.c{width:100%;max-width:420px;background:#f3f7fc;background-image:linear-gradient(#d3e0f0 1px,transparent 1px),linear-gradient(90deg,#d3e0f0 1px,transparent 1px);background-size:22px 22px;
+border:4px solid var(--ink);border-radius:26px;padding:24px 20px;text-align:center;box-shadow:0 14px 30px rgba(0,0,0,.35);transform:rotate(-1deg)}
+h1{font-size:24px;margin:6px 0}.t{font-size:56px;font-weight:700;color:#e23b3b;margin:4px 0}.w{font-size:20px;font-weight:600}
+a.b{display:block;margin:12px 0 0;padding:14px;border-radius:16px;border:3px solid var(--ink);font-weight:700;font-size:18px;text-decoration:none;color:#fff;background:#e23b3b;box-shadow:0 4px 0 var(--ink)}
+a.s{background:#fff;color:var(--ink)}.logo{font-size:30px;font-weight:700}.logo .r{color:#e23b3b}.logo .b2{color:#2563d9}small{display:block;margin-top:14px;opacity:.7}</style></head>
+<body><div class="c"><div class="logo"><span class="r">Papi</span><span class="b2">Duo</span></div><p class="w" id="who"></p><h1 id="g"></h1><div class="t" id="t"></div>
+<a class="b" id="open" href="#"></a><a class="b s" id="as" href="https://apps.apple.com/app/id6832245358">App Store</a><a class="b s" id="gp" href="https://play.google.com/store/apps/details?id=com.papiduo.app">Google Play</a><small id="note"></small></div>
+<script>
+const Q=new URLSearchParams(location.search), L=(Q.get('l')||navigator.language||'fr').slice(0,2), j=(Q.get('j')||'').replace(/[^a-z]/g,'');
+const TX={fr:{who:'{p} te lance un défi !',open:'▶ Relever le défi',note:'Pas encore PapiDuo ? Installe-le, puis touche à nouveau le lien.',s:'s'},
+ en:{who:'{p} challenges you!',open:'▶ Take the challenge',note:'No PapiDuo yet? Install it, then tap the link again.',s:'s'},
+ es:{who:'¡{p} te reta!',open:'▶ Aceptar el reto',note:'¿Aún no tienes PapiDuo? Instálalo y vuelve a tocar el enlace.',s:'s'}}[L]||null;
+const X=TX||{who:'{p} challenges you!',open:'▶ Take the challenge',note:'No PapiDuo yet? Install it, then tap the link again.'};
+const NAMES={miroir:['🪞','Le Miroir Magique','The Magic Mirror','El Espejo Mágico'],pizza:['🍕','Les Parts de Pizza','Pizza Slices','Porciones de Pizza'],paires:['⚡','Vite, les paires !','Quick Pairs!','¡Parejas rápidas!']};
+const p=(Q.get('e')||'🙂')+' '+(Q.get('p')||''), t=(+Q.get('t')||0)/10;
+document.getElementById('who').textContent=X.who.replace('{p}',p.trim());
+const N=NAMES[j]; document.getElementById('g').textContent=N?N[0]+' '+N[{fr:1,en:2,es:3}[L]||2]:'🎲 PapiDuo';
+document.getElementById('t').textContent='⏱️ '+t.toLocaleString(L,{minimumFractionDigits:1,maximumFractionDigits:1})+' s';
+const app='papiduo://'+j+'?d=1&n='+(+Q.get('n')||0)+'&g='+(+Q.get('g')||0)+'&t='+(+Q.get('t')||0)+'&e='+encodeURIComponent(Q.get('e')||'')+'&p='+encodeURIComponent(Q.get('p')||'');
+const o=document.getElementById('open'); o.textContent=X.open; o.href=app; document.getElementById('note').textContent=X.note;
+const ua=navigator.userAgent; if(/android/i.test(ua)) document.getElementById('as').remove(); else if(/iphone|ipad|macintosh/i.test(ua)) document.getElementById('gp').remove();
+if(j&&/iphone|ipad|android/i.test(ua)) setTimeout(()=>{ location.href=app; },300);
+</script></body></html>
