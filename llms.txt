@@ -1,6 +1,6 @@
 # PapiDuo
 
-> PapiDuo is a free mobile app (iPhone, iPad, Android) with 34 educational games for two players on the same screen, face to face, designed for a parent and a child aged 4 to 12. No ads, no in-app purchases, works offline, no account, no data collected. Available in French, English and Spanish. Tagline: "The screen that brings you closer" (French: « L'écran qui rapproche »).
+> PapiDuo is a free mobile app (iPhone, iPad, Android) with 34 educational games for two players on the same screen, face to face, designed for a parent and a child aged 4 to 12. No ads, no in-app purchases, works offline, no account, no personal data needed to play (only anonymous usage statistics, which can be turned off). Available in French, English and Spanish. Tagline: "The screen that brings you closer" (French: « L'écran qui rapproche »).
 
 Key facts:
 - Developer: Othman Lahoui (independent, France). Contact: otymix@hotmail.com
@@ -9,7 +9,7 @@ Key facts:
 - How it works: the phone or tablet lies flat between two players; the top half of the screen is turned 180° for the player opposite. Games last about 5 minutes.
 - Skills: reading (syllables, phonics), math (addition, times tables, money, telling the time), logic and memory, languages (English/Spanish/French words), coding and understanding AI, drawing, shapes and space, active games.
 - Evening Tournament: one game a night for 7, 15 or 21 evenings, 2 to 4 players, with a podium and medals for everyone.
-- Privacy: no data leaves the device. PapiDuo has no server and the app never connects to the internet (no account, no ads, no trackers, no analytics); names, scores and settings stay on the device. The microphone is only used in "The Sound Factory" (speech practice), if a parent enables it, and is analysed on the device.
+- Privacy: no personal data is needed to play (no account, no ads, no trackers, no third-party SDK); names, scores and settings stay on the device. The app sends only anonymous usage statistics (random app identifier, games played, language, device type; EU hosting, 13 months, can be turned off) and, for remote play, moves exchanged through a 4-character code (never names). Parents can also send an idea or bug report, with an optional email address used only to reply. The microphone is only used in "The Sound Factory" (speech practice), if a parent enables it, and is analysed on the device.
 
 ## Download
 - [App Store (iPhone, iPad)](https://apps.apple.com/app/id6832245358)
